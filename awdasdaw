@@ -1,0 +1,36 @@
+-- // Protected by Monsy Obfuscator
+local AOppvajx="772b4f0d642241d65f5058d62219f9f8464f82430493bc0d8d30ae994c096fbba93aa641e37e27204fda333b4497ff86830eb49677a85cd53c6f902fa1430c4311a4d8a6bf6b145162d842b45faf34e3a3e071a1416b3a84c6048685be830ac00012"
+local FPExsA7nkgu5VBU={}
+for f9__8mei7u=1,#AOppvajx,2 do
+  FPExsA7nkgu5VBU[#FPExsA7nkgu5VBU+1]=tonumber(string.sub(AOppvajx,f9__8mei7u,f9__8mei7u+1),16)
+end
+local eLebgRHwZC5hL={184,57,248,238,101,112,25,229,178,90,95,151,46,76,15}
+local HoHKq559u6={237,28,120,9,114,120,220,234,35,125,19,76,238,18,117}
+for f9__8mei7u=1,#FPExsA7nkgu5VBU do
+  FPExsA7nkgu5VBU[f9__8mei7u]=bit32.bxor(FPExsA7nkgu5VBU[f9__8mei7u],HoHKq559u6[(f9__8mei7u-1)%#HoHKq559u6+1])
+end
+local I0rhX9KVicyD=66571097
+local AaLgNPTUkse9f={}
+local aagPZHTB2=I0rhX9KVicyD
+for uOdXLBc2y=#FPExsA7nkgu5VBU-1,1,-1 do
+  aagPZHTB2=(aagPZHTB2*1664525+1013904223)%4294967296
+  local AJUAAugCXi=aagPZHTB2%(uOdXLBc2y+1)+1
+  table.insert(AaLgNPTUkse9f,1,{uOdXLBc2y+1,AJUAAugCXi})
+end
+for _,q4KRU6x in ipairs(AaLgNPTUkse9f) do
+  local OvNCnWxQeo=FPExsA7nkgu5VBU[q4KRU6x[1]]
+  FPExsA7nkgu5VBU[q4KRU6x[1]]=FPExsA7nkgu5VBU[q4KRU6x[2]]
+  FPExsA7nkgu5VBU[q4KRU6x[2]]=OvNCnWxQeo
+end
+local YGe6LItQo3g6Xow=""
+for f9__8mei7u=1,#FPExsA7nkgu5VBU do
+  YGe6LItQo3g6Xow=YGe6LItQo3g6Xow..string.char(bit32.bxor(FPExsA7nkgu5VBU[f9__8mei7u],eLebgRHwZC5hL[(f9__8mei7u-1)%#eLebgRHwZC5hL+1]))
+end
+if false then local QKWPpr3W=math.random() end
+local grCq0Y5C=nil
+local Ky6iXmbKUigBl,FFdnmWod=loadstring(YGe6LItQo3g6Xow)
+if Ky6iXmbKUigBl then
+  Ky6iXmbKUigBl()
+else
+  error("[Monsy Obfuscator] Decode failed: "..tostring(FFdnmWod))
+end
